@@ -99,7 +99,8 @@ async function charger() {
   importerDepuisLien();
 
   etat.ajout = { date: samediProchain(), categorie: 'P100', paires: 16, tour: 'quart', rang: 8 };
-  $('#pied-note').textContent = `Barème FFT du guide 2027, en vigueur depuis le ${dateFr(bareme.enVigueurDepuis)} · relevé le ${dateFr(joueur.releveLe)}`;
+  $('#pied-note').textContent = `Barème FFT du guide 2027, en vigueur depuis le ${dateFr(bareme.enVigueurDepuis)} · relevé le ${dateFr(joueur.releveLe)}`
+    + (cl.provisoire ? ` · estimations sur la liste de ${M.libelleMois(cl.tableDe.slice(0, 7))}, celle de ${M.libelleMois(joueur.mois)} n'est pas encore publiée par Ten'Up` : '');
   // à l'ouverture, le rang défile du classement du mois dernier à celui de ce mois-ci
   if (joueur.classement != null) vivRang.depuis(joueur.classement + (joueur.evolution || 0), joueur.classement);
   toutMettreAJour();
