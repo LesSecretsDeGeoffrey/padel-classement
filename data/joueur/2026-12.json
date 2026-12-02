@@ -1,7 +1,7 @@
 {
  "mois": "2026-12",
  "dateCalcul": "2026-12-01",
- "releveLe": "2026-12-01",
+ "releveLe": "2026-12-02",
  "classement": 26355,
  "points": 293,
  "evolution": 1598,
@@ -9,7 +9,7 @@
  "positionnement": {
   "france": [
    26391,
-   145102
+   145101
   ],
   "ligue": [
    1482,
